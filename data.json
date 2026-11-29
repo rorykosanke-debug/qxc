@@ -1,11 +1,6 @@
 {
- "updated": "2026-11-28T15:24:26.431Z",
+ "updated": "2026-11-29T13:59:41.007Z",
  "qxc": [
-  {
-   "expect": "26107",
-   "opendate": "",
-   "opencode": "2 8 3 4 5 6 4"
-  },
   {
    "expect": "26108",
    "opendate": "",
@@ -150,14 +145,14 @@
    "expect": "26136",
    "opendate": "",
    "opencode": "6 4 8 1 6 6 9"
+  },
+  {
+   "expect": "26137",
+   "opendate": "",
+   "opencode": "1 7 5 3 3 4 2"
   }
  ],
  "plw": [
-  {
-   "expect": "26289",
-   "opendate": "",
-   "opencode": "2 9 9 5 9"
-  },
   {
    "expect": "26290",
    "opendate": "",
@@ -302,6 +297,11 @@
    "expect": "26318",
    "opendate": "",
    "opencode": "5 0 4 0 8"
+  },
+  {
+   "expect": "26319",
+   "opendate": "",
+   "opencode": "9 7 2 7 7"
   }
  ]
 }
