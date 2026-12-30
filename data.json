@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:30:29.347Z",
+ "updated": "2026-12-30T23:40:23.144Z",
  "qxc": [
   {
    "expect": "26121",
@@ -154,11 +154,6 @@
  ],
  "plw": [
   {
-   "expect": "26320",
-   "opendate": "",
-   "opencode": "9 5 7 0 2"
-  },
-  {
    "expect": "26321",
    "opendate": "",
    "opencode": "4 9 3 6 7"
@@ -302,6 +297,11 @@
    "expect": "26349",
    "opendate": "",
    "opencode": "3 3 5 1 3"
+  },
+  {
+   "expect": "26350",
+   "opendate": "",
+   "opencode": "5 7 4 5 9"
   }
  ]
 }
